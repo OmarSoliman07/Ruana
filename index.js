@@ -37,3 +37,58 @@ const mainSlider = new Swiper(".main-slider", {
     clickable: true,
   },
 });
+let cardsSwiper = null;
+const mobileQuery = window.matchMedia("(max-width: 767.98px)");
+
+function toggleCardsSwiper(e) {
+  if (e.matches && !cardsSwiper) {
+    cardsSwiper = new Swiper(".cards-swiper", {
+      slidesPerView: 2,
+      spaceBetween: 12,
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".cards-swiper .swiper-pagination",
+        clickable: true,
+      },
+    });
+  } else if (!e.matches && cardsSwiper) {
+    cardsSwiper.destroy(true, true);
+    cardsSwiper = null;
+  }
+}
+
+toggleCardsSwiper(mobileQuery);
+mobileQuery.addEventListener("change", toggleCardsSwiper);
+
+
+
+
+
+let quickActionsSwiper = null;
+const quickMobileQuery = window.matchMedia("(max-width: 767.98px)");
+
+function toggleQuickActionsSwiper(e) {
+  if (e.matches && !quickActionsSwiper) {
+    quickActionsSwiper = new Swiper(".quick-actions-swiper", {
+      slidesPerView: 2,
+      spaceBetween: 12,
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".quick-actions-pagination",
+        clickable: true,
+      },
+    });
+  } else if (!e.matches && quickActionsSwiper) {
+    quickActionsSwiper.destroy(true, true);
+    quickActionsSwiper = null;
+  }
+}
+
+toggleQuickActionsSwiper(quickMobileQuery);
+quickMobileQuery.addEventListener("change", toggleQuickActionsSwiper);
