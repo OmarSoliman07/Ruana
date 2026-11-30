@@ -21,6 +21,7 @@
   --text-title: #1E1B2E;
   --Emergency-Contacts-secound-color: #6C7269;
   --Emergency-Contacts-bgColor: #F7F8F7;
+  --breadcrumb-secound-title: #716E81;
 }
 
 body {
@@ -223,7 +224,7 @@ h1 {
 }
 
 .sideBar-logo {
-  padding: 15px 15px 15px 18.75px;
+  padding: 12px;
   border-bottom: 1px solid var(--sidebar-logo-border);
 }
 
@@ -521,3 +522,26 @@ h1 {
     z-index: 4;
   }
 }
+
+.breadcrumb-secound-title{
+  color: var(--breadcrumb-secound-title);
+}
+
+.breadcrumb-main-title{
+  color: var(--text-title);
+}
+
+.padding-start-12{
+  padding-left: 12px;
+}
+
+
+.my-request-textColor{
+  color: var(--sidebar-section-title);
+}
+
+.my-approval-textColor{
+  color: var(#12101A);
+}
+
+

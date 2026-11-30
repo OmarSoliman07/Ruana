@@ -11,7 +11,7 @@ burger.addEventListener("click",function(){
 
 sideLinks.forEach(function (Link){
     Link.addEventListener("click", function(even){
-        even.preventDefault();
+       
         sideLinks.forEach(function(item){
             item.classList.remove("active");
         });
