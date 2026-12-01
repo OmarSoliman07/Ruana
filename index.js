@@ -12,6 +12,9 @@ const closeInfoModalBtn = document.getElementById("close-info-modal");
 const infoModalTitle = document.getElementById("info-modal-title");
 const infoModalDesc = document.getElementById("info-modal-desc");
 const infoLogo = document.querySelectorAll(".info-logo");
+let quickActionsSwiper = null;
+let quickLinksSwiper = null;
+const quickMobileQuery = window.matchMedia("(max-width: 767.98px)");
 
 
 burger.addEventListener("click",function(){
@@ -117,31 +120,6 @@ mobileQuery.addEventListener("change", toggleCardsSwiper);
 
 
 
-let quickActionsSwiper = null;
-const quickMobileQuery = window.matchMedia("(max-width: 767.98px)");
-
-function toggleQuickActionsSwiper(e) {
-  if (e.matches && !quickActionsSwiper) {
-    quickActionsSwiper = new Swiper(".quick-actions-swiper", {
-      slidesPerView: 2,
-      spaceBetween: 12,
-      autoplay: {
-        delay: 3000,
-        disableOnInteraction: false,
-      },
-      pagination: {
-        el: ".quick-actions-pagination",
-        clickable: true,
-      },
-    });
-  } else if (!e.matches && quickActionsSwiper) {
-    quickActionsSwiper.destroy(true, true);
-    quickActionsSwiper = null;
-  }
-}
-
-toggleQuickActionsSwiper(quickMobileQuery);
-quickMobileQuery.addEventListener("change", toggleQuickActionsSwiper);
 
 
 
@@ -161,3 +139,57 @@ closeInfoModalBtn.addEventListener("click", function () {
   infoModal.classList.remove("d-flex");
   infoModal.classList.add("d-none");
 });
+
+
+
+
+
+
+
+
+
+function toggleQuickActionsSwiper(e) {
+  if (e.matches) {
+    if (!quickActionsSwiper && document.querySelector(".quick-actions-swiper")) {
+      quickActionsSwiper = new Swiper(".quick-actions-swiper", {
+        slidesPerView: 2,
+        spaceBetween: 12,
+        autoplay: {
+          delay: 3000,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: ".quick-actions-pagination",
+          clickable: true,
+        },
+      });
+    }
+
+    if (!quickLinksSwiper && document.querySelector(".quick-links-swiper")) {
+      quickLinksSwiper = new Swiper(".quick-links-swiper", {
+        slidesPerView: 2,
+        spaceBetween: 12,
+        autoplay: {
+          delay: 3000,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: ".quick-links-pagination",
+          clickable: true,
+        },
+      });
+    }
+  } else {
+    if (quickActionsSwiper) {
+      quickActionsSwiper.destroy(true, true);
+      quickActionsSwiper = null;
+    }
+    if (quickLinksSwiper) {
+      quickLinksSwiper.destroy(true, true);
+      quickLinksSwiper = null;
+    }
+  }
+}
+
+toggleQuickActionsSwiper(quickMobileQuery);
+quickMobileQuery.addEventListener("change", toggleQuickActionsSwiper);

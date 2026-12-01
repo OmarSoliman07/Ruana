@@ -245,20 +245,19 @@ h1 {
 }
 
 
-
 .sideLink {
   position: relative;
   border-radius: 8px;
   font-weight: 500;
-  transition: background-color 0.15s ease, color 0.15s ease;
 }
 
 .sideLink:hover {
   background-color: var(--hover-color);
+  color: var(--sidebar-focus);
 }
 
 .sideLink.active {
-  background-color: var(--hover-color);
+  background-color: #3e3b5c;
   color: var(--sidebar-focus);
   font-weight: 600;
 }
@@ -269,9 +268,11 @@ h1 {
   top: 0;
   bottom: 0;
   left: 0;
-  width: 4px;
-  border-radius: 8px 0 0 8px;
-  background-color: var(--sidebar-active);
+  width: 8px;
+  border-top-left-radius: 14px;
+  border-bottom-left-radius: 14px;
+  border-left: 3px solid var(--sidebar-active);
+  pointer-events: none;
 }
 .topBar {
   background-color: var(--sidebar-focus);
@@ -463,40 +464,58 @@ h1 {
 }
 
 
-
 @media (min-width: 768px) {
-  .quick-actions-swiper .swiper-wrapper {
+  .quick-actions-swiper .swiper-wrapper,
+  .quick-links-swiper .swiper-wrapper {
     display: grid !important;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 12px;
   }
 
-  .quick-actions-swiper .swiper-slide {
+  .quick-actions-swiper .swiper-slide,
+  .quick-links-swiper .swiper-slide {
     width: auto !important;
     margin-right: 0 !important;
   }
 }
 
-@media (max-width: 768px) {
-  .quick-actions-swiper {
+@media (max-width: 767.98px) {
+  .quick-actions-swiper,
+  .quick-links-swiper {
     padding-top: 2px;
     overflow: hidden;
   }
 
-  .quick-actions-swiper .swiper-wrapper {
+  .quick-actions-swiper .swiper-wrapper,
+  .quick-links-swiper .swiper-wrapper {
     display: flex;
-    flex-wrap: nowrap;
     align-items: stretch;
   }
 
-  .quick-actions-swiper .swiper-slide {
+  .quick-actions-swiper .swiper-slide,
+  .quick-links-swiper .swiper-slide {
     flex: 0 0 auto;
-    max-width: none;
-    padding-left: 0;
-    padding-right: 0;
+    box-sizing: border-box;
   }
 }
+@media (max-width: 767.98px) {
+  .quick-actions-swiper,
+  .quick-links-swiper {
+    padding-top: 2px;
+    overflow: hidden;
+  }
 
+  .quick-actions-swiper .swiper-wrapper,
+  .quick-links-swiper .swiper-wrapper {
+    display: flex;
+    align-items: stretch;
+  }
+
+  .quick-actions-swiper .swiper-slide,
+  .quick-links-swiper .swiper-slide {
+    box-sizing: border-box;
+  }
+}
 .quick-actions-swiper .swiper-pagination-bullet {
   background-color: #cecbd7;
   opacity: 1;
