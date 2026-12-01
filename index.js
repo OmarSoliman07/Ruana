@@ -2,7 +2,12 @@ let burger = document.getElementById("burger");
 let sideNav = document.getElementById("side-nav");
 let sideLinks = document.querySelectorAll(".sideLink");
 let closebtn= document.getElementById("close-btn");
-let topBanner= document.querySelector(".topBanner")
+let topBanner= document.querySelector(".topBanner");
+const accountBtn = document.querySelector(".topBar-account");
+const accountMenu = document.getElementById("account-menu");
+const notifBtn = document.getElementById("notification-btn");
+const notifMenu = document.getElementById("notification-menu");
+
 
 burger.addEventListener("click",function(){
     sideNav.classList.toggle("d-none")
@@ -21,6 +26,46 @@ sideLinks.forEach(function (Link){
 
 closebtn.addEventListener("click",function(){
     topBanner.classList.add("d-none");
+});
+
+
+
+
+
+
+function openNotificationMenu() {
+  notifMenu.classList.add("show");
+  notifBtn.classList.add("open");
+}
+
+function closeNotificationMenu() {
+  notifMenu.classList.remove("show");
+  notifBtn.classList.remove("open");
+}
+
+notifBtn.addEventListener("click", function (e) {
+  e.stopPropagation();
+
+  notifMenu.classList.contains("show") ? closeNotificationMenu() : openNotificationMenu();
+});
+
+
+
+
+
+
+function openAccountMenu() {
+  accountMenu.classList.add("show");
+  accountBtn.classList.add("open");
+}
+
+function closeAccountMenu() {
+  accountMenu.classList.remove("show");
+  accountBtn.classList.remove("open");
+}
+accountBtn.addEventListener("click", function (e) {
+  e.stopPropagation();
+  accountMenu.classList.contains("show") ? closeAccountMenu() : openAccountMenu();
 });
 
 
