@@ -7,6 +7,11 @@ const accountBtn = document.querySelector(".topBar-account");
 const accountMenu = document.getElementById("account-menu");
 const notifBtn = document.getElementById("notification-btn");
 const notifMenu = document.getElementById("notification-menu");
+const infoModal = document.getElementById("info-modal");
+const closeInfoModalBtn = document.getElementById("close-info-modal");
+const infoModalTitle = document.getElementById("info-modal-title");
+const infoModalDesc = document.getElementById("info-modal-desc");
+const infoLogo = document.querySelectorAll(".info-logo");
 
 
 burger.addEventListener("click",function(){
@@ -137,3 +142,22 @@ function toggleQuickActionsSwiper(e) {
 
 toggleQuickActionsSwiper(quickMobileQuery);
 quickMobileQuery.addEventListener("change", toggleQuickActionsSwiper);
+
+
+
+
+
+
+
+
+infoLogo.forEach(function (logo) {
+  logo.addEventListener("click", function () {
+    infoModal.classList.add("d-flex");
+    infoModal.classList.remove("d-none");
+  });
+});
+
+closeInfoModalBtn.addEventListener("click", function () {
+  infoModal.classList.remove("d-flex");
+  infoModal.classList.add("d-none");
+});
