@@ -22,6 +22,7 @@
   --Emergency-Contacts-secound-color: #6C7269;
   --Emergency-Contacts-bgColor: #F7F8F7;
   --breadcrumb-secound-title: #716E81;
+  --tag-bg-color: #efeff3;
 }
 .cursor-pointer {
 cursor: pointer;
@@ -82,6 +83,9 @@ h1 {
 .padding-20px {
   padding: 20px;
 }
+.padding-24px {
+  padding: 24px;
+}
 
 .padding-x-8 {
   padding-right: 8px;
@@ -133,6 +137,9 @@ h1 {
 .fs-14 {
   font-size: 14px;
 }
+.fs-16 {
+  font-size: 16px;
+}
 
 .fs-22 {
   font-size: 22px;
@@ -144,6 +151,9 @@ h1 {
 
 .line-height-21px {
   line-height: 21px;
+}
+.line-height-24px {
+  line-height: 24px;
 }
 
 .line-height-27 {
@@ -537,6 +547,11 @@ h1 {
   }
 }
 
+.breadcrumb {
+  --bs-breadcrumb-divider-color: #716E81;
+  --bs-breadcrumb-item-active-color: #12101A;
+}
+
 .breadcrumb-secound-title{
   color: var(--breadcrumb-secound-title);
 }
@@ -641,4 +656,127 @@ h1 {
   background-color: transparent;
   color: var(--text-title);
   cursor: pointer;
+}
+
+
+.InboxbeadCrump-bg{
+  background-color: var(--body-bg-color);
+}
+
+#approvalsTab{
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.border-transparent{
+  border-color: transparent;
+}
+
+.padding-12{
+  padding: 12px;
+}
+.w-95{
+  width: 95%;
+}
+
+.w-85{
+  width: 85%;
+}
+
+.filter-btn{
+  border-color: var(--main-bg-color);
+  color: var(--main-bg-color);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+.filter-btn:hover{
+  background-color: var(--main-bg-color);
+  color: var(--sidebar-focus);
+}
+
+.padding-y-16{
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.request-status-pending {
+  background-color: #fbf2df;
+  color: #8A6111;
+}
+
+.text-body-color{
+  color: var(--text-body);
+}
+.tag-bg-color {
+  background-color: var(--tags-bg-color);
+}
+.badge{
+  color:#5A5F73
+}
+
+.padding-top-8{
+  padding-top: 8px;
+}
+.hr-color{
+  border-color: var(--border-color);
+}
+.h-3{
+  height: 3px;
+}
+.btn.approve-btn,
+.btn.approve-btn:hover,
+.btn.approve-btn:focus,
+.btn.approve-btn:active,
+.btn.approve-btn:focus-visible {
+  --bs-btn-color: var(--main-bg-color);
+  --bs-btn-bg: var(--sidebar-active);
+  --bs-btn-hover-color: var(--main-bg-color);
+  --bs-btn-hover-bg: var(--sidebar-active);
+  --bs-btn-active-color: var(--main-bg-color);
+  --bs-btn-active-bg: var(--sidebar-active);
+  --bs-btn-focus-shadow-rgb: none;
+
+  color: var(--main-bg-color) !important;
+  background-color: var(--sidebar-active) !important;
+  box-shadow: none !important;
+}
+
+.btn.btn-reject,
+.btn.btn-reject:hover,
+.btn.btn-reject:focus,
+.btn.btn-reject:active,
+.btn.btn-reject:focus-visible {
+  --bs-btn-color: #B42318;
+  --bs-btn-bg: #fbedeb;
+  --bs-btn-hover-color: #B42318;
+  --bs-btn-hover-bg: #fbedeb;
+  --bs-btn-active-color: #B42318;
+  --bs-btn-active-bg: #fbedeb;
+  --bs-btn-focus-shadow-rgb: none;
+
+  color: #B42318 !important;
+  background-color: #fbedeb !important;
+  box-shadow: none !important;
+}
+
+@media screen and (max-width: 780px) {
+  .approve-btn,
+  .btn-reject {
+    flex: 1 1 calc(50% - 8px);
+    width: auto;
+  }
+
+  .filter-btn {
+    width: 100%;
+  }
+}
+
+.pading-y-16{
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.padding-y-24px {
+  padding-top: 24px;
+  padding-bottom: 24px;
 }
