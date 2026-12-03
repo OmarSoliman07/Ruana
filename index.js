@@ -41,40 +41,40 @@ closebtn.addEventListener("click",function(){
 
 
 
-function openNotificationMenu() {
-  notifMenu.classList.add("show");
-  notifBtn.classList.add("open");
-}
+// function openNotificationMenu() {
+//   notifMenu.classList.add("show");
+//   notifBtn.classList.add("open");
+// }
 
-function closeNotificationMenu() {
-  notifMenu.classList.remove("show");
-  notifBtn.classList.remove("open");
-}
+// function closeNotificationMenu() {
+//   notifMenu.classList.remove("show");
+//   notifBtn.classList.remove("open");
+// }
 
-notifBtn.addEventListener("click", function (e) {
-  e.stopPropagation();
+// notifBtn.addEventListener("click", function (e) {
+//   e.stopPropagation();
 
-  notifMenu.classList.contains("show") ? closeNotificationMenu() : openNotificationMenu();
-});
-
-
+//   notifMenu.classList.contains("show") ? closeNotificationMenu() : openNotificationMenu();
+// });
 
 
 
 
-function openAccountMenu() {
-  accountMenu.classList.add("show");
-  accountBtn.classList.add("open");
-}
 
-function closeAccountMenu() {
-  accountMenu.classList.remove("show");
-  accountBtn.classList.remove("open");
-}
-accountBtn.addEventListener("click", function (e) {
-  e.stopPropagation();
-  accountMenu.classList.contains("show") ? closeAccountMenu() : openAccountMenu();
-});
+
+// function openAccountMenu() {
+//   accountMenu.classList.add("show");
+//   accountBtn.classList.add("open");
+// }
+
+// function closeAccountMenu() {
+//   accountMenu.classList.remove("show");
+//   accountBtn.classList.remove("open");
+// }
+// accountBtn.addEventListener("click", function (e) {
+//   e.stopPropagation();
+//   accountMenu.classList.contains("show") ? closeAccountMenu() : openAccountMenu();
+// });
 
 
 
