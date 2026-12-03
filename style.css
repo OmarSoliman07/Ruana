@@ -689,6 +689,9 @@ h1 {
 .padding-12{
   padding: 12px;
 }
+.w-40{
+  width: 40%;
+}
 .w-95{
   width: 95%;
 }
@@ -825,3 +828,23 @@ h1 {
   padding-top: 24px;
   padding-bottom: 24px;
 }
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  .employee-id-card {
+    width: 100%;
+    max-width: 340px;
+    margin-inline: auto;
+  }
+
+  .employee-id-card .card-body {
+    align-items: center;
+    text-align: center;
+  }
+}
+
