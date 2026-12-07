@@ -330,7 +330,7 @@
   <div class="container p-0">
     <section class="d-flex flex-column gap-16px">
       <div class="d-flex flex-column gap-8px padding-16 px-4 rounded-4 bg-white">
-        <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+        <nav style="--bs-breadcrumb-divider: '>';">
           <ol class="breadcrumb d-flex align-items-center mb-0">
             <li class="breadcrumb-item d-flex align-items-center">
               <a href="index.html" class="fs-12 breadcrumb-secound-title fw-medium text-decoration-none">Home</a>
@@ -339,7 +339,7 @@
             <path d="M14.8759 11.5587C14.9429 11.6257 14.9764 11.7027 14.9764 11.7897C14.9764 11.8768 14.9429 11.9538 14.8759 12.0208L10.1951 16.7016C10.1281 16.7685 10.0511 16.802 9.96408 16.802C9.87702 16.802 9.80001 16.7685 9.73305 16.7016L9.23082 16.1993C9.16385 16.1324 9.13037 16.0554 9.13037 15.9683C9.13037 15.8813 9.16385 15.8043 9.23082 15.7373L13.1784 11.7897L9.23082 7.8422C9.16385 7.77523 9.13037 7.69823 9.13037 7.61117C9.13037 7.52412 9.16385 7.44711 9.23082 7.38014L9.73305 6.87791C9.80001 6.81095 9.87702 6.77747 9.96408 6.77747C10.0511 6.77747 10.1281 6.81095 10.1951 6.87791L14.8759 11.5587Z" fill-rule="evenodd" clip-rule="evenodd" fill="#716E81"/>
             </svg>
 
-            <li class="breadcrumb-item active d-flex align-items-center fs-12 fw-medium" aria-current="page">Create Communications</li>
+            <li class="breadcrumb-item active d-flex align-items-center fs-12 fw-medium">Create Communications</li>
           </ol>
         </nav>
 
@@ -353,11 +353,11 @@
 
 <section>
   <div class="container p-0">
-    <div class="d-flex flex-column gap-20px padding-20px rounded-4 bg-white">
+    <article class="d-flex flex-column gap-20px padding-20px rounded-4 bg-white">
       <h2 class="fw-bold fs-16 line-height-22px m-0">General Information</h2>
       <form action="" class="d-flex flex-column gap-4">
         <div class="d-flex flex-column gap-2 w-50 width-sm">
-          <label for="communication-type" class="form-label m-0">
+          <label for="communication-type" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">
             Content Type <span class="required-mark">*</span>
           </label>
           <select id="communication-type" class="form-select" required>
@@ -377,10 +377,10 @@
             </div>
 
             <div class="d-flex flex-column gap-2 w-50 width-sm">
-                <label for="date" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">
+                <label for="Expiry-Date" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">
                 Expiry Date 
                 </label>
-                <input type="date" id="date" class="form-control">
+                <input type="date" id="Expiry-Date" class="form-control">
             </div>
             
         </div>
@@ -392,10 +392,10 @@
                  </label>
                     </div>
 
-               <div class="d-flex flex-column gap-1">
+               <section class="d-flex flex-column gap-1">
                 <h2 class="fw-bold fs-16 line-height-22px m-0">Target Audience</h2>
                 <p class="breadcrumb-secound-title fs-12 ">You have to choose at least one option</p>
-               </div>
+               </section>
 
                              <div class="d-flex gap-20px">
                                 <label for="all-employees" class="d-flex align-items-center gap-2 fs-14 line-height-21px radio-notFocus-title radio-label">
@@ -410,7 +410,7 @@
 
 
 
-                    <div class="d-flex  gap-16px ">
+                    <div class="d-flex flex-column flex-md-row gap-16px ">
                 
                <div class="d-flex flex-column w-50 width-sm">
                           <label for="Department" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">
@@ -462,10 +462,10 @@
 
 
                      <div class="d-flex flex-column w-50 width-sm">
-                          <label for="Additional Users" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">
+                          <label for="Additional-Users-selector" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">
                             Additional Users
                           </label>
-                            <select id="Additional Users" class="form-select" >
+                            <select id="Additional-Users-selector" class="form-select" >
                                 <option value="">Select</option>
                                 <option value="email">Ahmed</option>
                                 <option value="sms">Omar</option>
@@ -476,12 +476,109 @@
 
 
 
-                        <div class="d-flex flex-column gap-1">
+                        <section class="d-flex flex-column gap-20px ">
                 <h2 class="fw-bold fs-16 line-height-22px m-0">Announcement</h2>
-               </div>
+
+                <div class="d-flex flex-column flex-md-row gap-16px">
+
+                    <div class="d-flex flex-column gap-8px w-50 width-sm">
+                        <label for="english-input" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">Title English <span class="required-mark">*</span></label>
+                       <div class="d-flex flex-column gap-1">
+                         <input id="english-input" type="text" class="form-control" required>
+                        <p class="fs-12 line-height-18px breadcrumb-secound-title">Max letters 200</p>
+                       </div>
+                    </div>
+
+
+
+
+                    <div class="d-flex flex-column gap-8px w-50 width-sm">
+                        <label for="Arabic-input" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">Title Arabic <span class="required-mark">*</span></label>
+                       <div class="d-flex flex-column gap-1">
+                         <input id="Arabic-input" type="text" class="form-control" required>
+                        <p class="fs-12 line-height-18px breadcrumb-secound-title">Max letters 200</p>
+                       </div>
+                    </div>
+
+                </div>
+
+
+
+
+
+
+
+
+
+                <div class="d-flex flex-column flex-md-row gap-16px">
+
+                    <div class="d-flex flex-column gap-8px w-50 width-sm">
+                        <label for="Cover-Image" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">Cover Image </label>
+                       <div class="d-flex flex-column gap-1">
+                         <input id="Cover-Image" type="file" class="form-control">
+                        <p class="fs-12 line-height-18px breadcrumb-secound-title">JPG, PNG, WEBP | 500 KB | 1200×630 px (16:9 ratio)</p>
+                       </div>
+                    </div>
+
+
+
+
+                    <div class="d-flex flex-column gap-8px w-50 width-sm">
+                        <label for="Attach-File" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">Attach File</label>
+                       <div class="d-flex flex-column gap-1">
+                         <input id="Attach-File" type="file" class="form-control">
+                        <p class="fs-12 line-height-18px breadcrumb-secound-title">Max letters 200</p>
+                       </div>
+                    </div>
+
+                </div>
+
+
+
+
+
+                <div class="d-flex flex-column flex-md-row gap-16px">
+                <div class="d-flex flex-column gap-8px w-50 width-sm">
+                    <label for="Description-English" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">Description English</label>
+                    <div class="d-flex flex-column gap-1">
+                    <textarea id="Description-English" class="form-control description-textarea" placeholder="Add Comment Max Letters 5000"></textarea>
+                    </div>
+                </div>
+
+                <div class="d-flex flex-column gap-8px w-50 width-sm">
+                    <label for="Description-Arabic" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">Description Arabic</label>
+                    <div class="d-flex flex-column gap-1">
+                    <textarea id="Description-Arabic" class="form-control description-textarea" placeholder="Add Comment Max Letters 5000"></textarea>
+                    </div>
+                </div>
+                </div>
+
+        <div class="d-flex flex-column gap-8px w-50 width-sm">
+                        <label for="link-input" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">Link </label>
+                       <div class="d-flex flex-column gap-1">
+                         <input id="link-input" type="url" class="form-control">
+                       </div>
+                    </div>
+
+
+                     <div class="d-flex align-items-center gap-16px ">
+                          <button type="button" class="btn approve-btn  fw-medium fs-16 line-height-24px">
+                            create
+                          </button>
+
+                          <button type="button" class="btn filter-btn fw-medium fs-16 line-height-24px">
+                            cancel
+                          </button>
+
+                          <button type="button" class="btn filter-btn fw-medium fs-16 line-height-24px text-nowrap ">
+                            Save as a Draft
+                          </button>
+                        </div>
+
+               </section>
 
       </form>
-    </div>
+    </article>
   </div>
 </section>
 

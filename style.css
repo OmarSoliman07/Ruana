@@ -84,6 +84,9 @@ h1 {
 .gap-21px {
   gap: 21px;
 }
+.gap-32px {
+  gap: 32px;
+}
 
 .padding-6 {
   padding: 6px;
@@ -141,6 +144,9 @@ h1 {
 
 .padding-s-32 {
   padding-left: 32px;
+}
+.padding-top-32{
+  padding-top: 32px;
 }
 
 .fs-12 {
@@ -933,4 +939,12 @@ input:focus-visible,
 
 #Position:disabled {
   color: var(--breadcrumb-secound-title);
+}
+
+
+
+
+.description-textarea {
+  height: 110px;
+  resize: vertical;
 }
