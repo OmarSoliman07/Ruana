@@ -350,6 +350,114 @@
       </div>
     </section>
   </div>
+
+<section>
+  <div class="container p-0">
+    <div class="d-flex flex-column gap-20px padding-20px rounded-4 bg-white">
+      <h2 class="fw-bold fs-16 line-height-22px m-0">General Information</h2>
+      <form action="" class="d-flex flex-column gap-4">
+        <div class="d-flex flex-column gap-2 w-50 width-sm">
+          <label for="communication-type" class="form-label m-0">
+            Content Type <span class="required-mark">*</span>
+          </label>
+          <select id="communication-type" class="form-select" required>
+            <option value="">Select</option>
+            <option value="email">Email</option>
+            <option value="sms">SMS</option>
+          </select>
+        </div>
+
+
+        <div class="d-flex date-section gap-16px">
+            <div class="d-flex flex-column gap-2 w-50 width-sm">
+                <label for="date" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">
+                Publish Date <span class="required-mark">*</span>
+                </label>
+                <input type="date" id="date" class="form-control"  required>
+            </div>
+
+            <div class="d-flex flex-column gap-2 w-50 width-sm">
+                <label for="date" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">
+                Expiry Date 
+                </label>
+                <input type="date" id="date" class="form-control">
+            </div>
+            
+        </div>
+        
+               <div class="d-flex gap-8px align-items-center">
+                <input type="checkbox" id="display" class="form-check-input custom-check m-0">
+                 <label for="display" class="fs-14 line-height-21px checkbox-title-color m-0 cursor-pointer">
+                   Display in Internal Communication Slider
+                 </label>
+                    </div>
+
+               <div class="d-flex flex-column gap-1">
+                <h2 class="fw-bold fs-16 line-height-22px m-0">Target Audience</h2>
+                <p class="breadcrumb-secound-title fs-12 ">You have to choose at least one option</p>
+               </div>
+
+                             <div class="d-flex gap-20px">
+                                <label for="all-employees" class="d-flex align-items-center gap-2 fs-14 line-height-21px radio-notFocus-title radio-label">
+                                    <input type="radio" id="all-employees" name="target-audience" value="all-employees" class="form-check-input m-0">
+                                    All Employees
+                                </label>
+                                <label for="audience-selection" class="d-flex align-items-center gap-2 fs-14 line-height-21px radio-label">
+                                    <input type="radio" id="audience-selection" name="target-audience" value="audience-selection" class="form-check-input m-0">
+                                    Audience selection
+                                </label>
+                             </div>
+
+
+
+                    <div class="d-flex  gap-16px ">
+                
+               <div class="d-flex flex-column w-50 width-sm">
+                          <label for="Department" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">
+                            Department
+                          </label>
+                            <select id="Department" class="form-select" >
+                                <option value="">Select</option>
+                                <option value="email">Technical Division</option>
+                                <option value="sms">Finance</option>
+                            </select>
+              
+                        </div>
+
+
+
+               <div class="d-flex flex-column w-50 width-sm">
+                      <label for="Position" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">
+                         Position
+                       </label>
+                   <select id="Position" class="form-select" disabled>
+                       <option value="">Filled text</option>
+                     </select>
+                </div>
+
+                            
+                    </div>
+
+
+                    
+                    
+                <div class="d-flex flex-column w-50 width-sm">
+                      <label for="Gender" class="form-label m-0 fs-14 line-height-21px breadcrumb-secound-title">
+                         Gender
+                       </label>
+                   <select id="Gender" class="form-select">
+                       <option value="">Select</option>
+                       <option value="Male">Male</option>
+                       <option value="Female">Female</option>
+                     </select>
+                </div>
+
+      </form>
+    </div>
+  </div>
+</section>
+
+
 </main>
     </div>
     </div>
