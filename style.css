@@ -518,6 +518,8 @@ h1 {
   }
 }
 
+
+
 @media (max-width: 767.98px) {
   .quick-actions-swiper,
   .quick-links-swiper {
@@ -565,14 +567,18 @@ h1 {
   width: 18px;
   border-radius: 33554400px;
 }
-
-@media (max-width: 768px) {
+@media (max-width: 767.98px) {
   #side-nav {
     position: fixed;
     top: 0;
     left: 0;
-    bottom: 0;
-    z-index: 4;
+    height: 100dvh;
+    z-index: 1050;
+  }
+
+  #side-nav > nav {
+    min-height: 0;
+    -webkit-overflow-scrolling: touch;
   }
 }
 

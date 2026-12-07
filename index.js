@@ -11,12 +11,15 @@ let quickActionsSwiper = null;
 let quickLinksSwiper = null;
 const modalButtons = document.querySelectorAll('[data-bs-target="#systemInfoModal"]');
 
-
-
-
 burger?.addEventListener("click", function () {
-    sideNav?.classList.toggle("d-none");
-    sideNav?.classList.toggle("d-md-none");
+    if (!sideNav) return;
+    if (window.innerWidth < 768) {
+        const isHidden = sideNav.classList.contains("d-none");
+        sideNav.classList.toggle("d-none", !isHidden);
+        sideNav.classList.toggle("d-flex", isHidden);
+    } else {
+        sideNav.classList.toggle("d-md-none");
+    }
 });
 
 sideLinks.forEach(function (Link) {
@@ -113,6 +116,10 @@ function toggleQuickActionsSwiper(e) {
         }
     }
 }
+
+toggleQuickActionsSwiper(mobileQuery);
+mobileQuery.addEventListener("change", toggleQuickActionsSwiper);
+
 modalButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
         const { img, title, desc } = btn.dataset;
