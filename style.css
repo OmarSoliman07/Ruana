@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'Montserrat';
-  src: url('../assets/Montserrat-VariableFont_wght.ttf') format('truetype');
+  src: url('assets/Montserrat-VariableFont_wght.ttf') format('truetype');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -8,7 +8,7 @@
 
 @font-face {
   font-family: 'Montserrat';
-  src: url('../assets/Montserrat-Italic-VariableFont_wght.ttf') format('truetype');
+  src: url('assets/Montserrat-Italic-VariableFont_wght.ttf') format('truetype');
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -953,4 +953,39 @@ input:focus-visible,
 .description-textarea {
   height: 110px;
   resize: vertical;
+}
+
+
+
+.file-upload {
+  position: relative;
+}
+
+.file-upload-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.file-upload-box {
+  min-width: 0;
+}
+
+.file-upload-icon {
+  flex-shrink: 0;
+}
+
+.file-upload-name {
+  color: var(--breadcrumb-secound-title);
+}
+
+.file-upload.selected .file-upload-name {
+  color: var(--text-title);
+}
+
+.file-upload-input:focus + .file-upload-box {
+  border-color: var(--sidebar-active);
 }

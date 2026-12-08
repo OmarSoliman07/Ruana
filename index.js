@@ -128,3 +128,9 @@ modalButtons.forEach((btn) => {
         modalAppDesc.textContent = desc;
     });
 });
+
+
+
+
+
+
