@@ -858,7 +858,8 @@ h1 {
 
 
 
-.business-id-card {
+.business-id-card,
+.Digital-Card-pane {
   max-width: 420px;
 }
 
@@ -988,4 +989,13 @@ input:focus-visible,
 
 .file-upload-input:focus + .file-upload-box {
   border-color: var(--sidebar-active);
+}
+
+
+@media (min-width: 1400px) {
+  .business-id-card,
+  #Digital-Card-pane .employee-id-card {
+    width: 100%;
+    max-width: 100%;
+  }
 }
