@@ -163,6 +163,9 @@ h1 {
 .fs-16 {
   font-size: 16px;
 }
+.fs-20{
+  font-size: 20px;
+}
 
 .fs-22 {
   font-size: 22px;
@@ -180,6 +183,9 @@ h1 {
 }
 .line-height-24px {
   line-height: 24px;
+}
+.line-height-25px {
+  line-height: 25px;
 }
 
 .line-height-27 {
@@ -997,5 +1003,36 @@ input:focus-visible,
   #Digital-Card-pane .employee-id-card {
     width: 100%;
     max-width: 100%;
+  }
+}
+
+
+.pickup-select {
+  color: var(--breadcrumb-secound-title);
+}
+
+.pickup-select option {
+  color: var(--text-title);
+}
+
+.pickup-select:valid {
+  color: var(--text-title);
+}
+
+.form-control::placeholder {
+  color: var(--breadcrumb-secound-title);
+ 
+}
+
+
+
+
+
+
+@media (max-width: 768px) {
+  .form-action-btn {
+    width: auto !important;
+    flex: 0 0 auto;
+    min-width: 0;
   }
 }
